@@ -1,0 +1,8 @@
+version: v2
+inputs:
+  - directory: ../myshop-schema       # points to the local schema folder — no buf.build needed
+plugins:
+  - local: protoc-gen-ruby
+    out: lib/proto
+  - local: protoc-gen-twirp_ruby
+    out: lib/proto

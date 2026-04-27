@@ -1,0 +1,10 @@
+# Generated code — belongs in each consumer repo, not here
+*_pb.rb
+*_pb2.py
+*.pb.go
+*_pb.ts
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,5 @@
+source "https://rubygems.org"
+
+gem "twirp"
+gem "google-protobuf"
+gem "faraday"   # HTTP client for Twirp calls

@@ -1,0 +1,3 @@
+# Generated proto code — produced by `buf generate`, do not commit
+lib/proto/*_pb.rb
+lib/proto/*_twirp.rb
